@@ -99,6 +99,10 @@ body {
   padding: 12px;
   margin: auto;
 }
+.writingvertical {
+  writing-mode: vertical-rl; /* or vertical-lr */
+  text-orientation: mixed; /* or upright */
+}
 
 @media screen and (min-width: 700px) {
   p {
